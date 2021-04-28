@@ -25,6 +25,11 @@
     <td>Open listings inventory to show items from one player</td>
   </tr>
   <tr>
+    <td></td>
+    <td>marketplace.listings.other.remove</td>
+    <td>Remove items from listings to player mails</td>
+  </tr>
+  <tr>
     <td>/mp mails</td>
     <td>marketplace.mails</br></td>
     <td>Open his mails inventory</td>
@@ -32,7 +37,7 @@
   <tr>
     <td>/mp mails [player|uuid]</td>
     <td>marketplace.mails.other</br></td>
-    <td>Open his player mails inventory</td>
+    <td>Open player mails inventory</td>
   </tr>
   <tr>
     <td>/mp logs</td>
