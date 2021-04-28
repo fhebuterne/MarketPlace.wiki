@@ -10,7 +10,7 @@
 </thead>
 <tbody>
   <tr>
-    <td>/mp add <unit_price></td>
+    <td>/mp add &#60;unit_price&#62;</td>
     <td>marketplace.add</td>
     <td>Sell items in player right hand with unit price defined in argument</td>
   </tr>
