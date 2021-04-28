@@ -1,0 +1,48 @@
+# Commands and Permissions
+
+<table>
+<thead>
+  <tr>
+    <th>Command</th>
+    <th>Permission</th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>/mp add <unit_price></td>
+    <td>marketplace.add</td>
+    <td>Sell items in player right hand with unit price defined in argument</td>
+  </tr>
+  <tr>
+    <td>/mp listings</td>
+    <td>marketplace.listings</td>
+    <td>Open listings inventory for current player with all items available</td>
+  </tr>
+  <tr>
+    <td>/mp listings [player|uuid]</td>
+    <td>marketplace.listings.other</td>
+    <td>Open listings inventory to show items from one player</td>
+  </tr>
+  <tr>
+    <td>/mp mails</td>
+    <td>marketplace.mails</br></td>
+    <td>Open his mails inventory</td>
+  </tr>
+  <tr>
+    <td>/mp mails [player|uuid]</td>
+    <td>marketplace.mails.other</br></td>
+    <td>Open his player mails inventory</td>
+  </tr>
+  <tr>
+    <td>/mp logs</td>
+    <td>marketplace.logs</br></td>
+    <td>Show paginated plugin logs</td>
+  </tr>
+  <tr>
+    <td>/mp reload</td>
+    <td>marketplace.reload</br></td>
+    <td>Reload plugin configuration and translation</td>
+  </tr>
+</tbody>
+</table>
