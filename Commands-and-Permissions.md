@@ -40,6 +40,11 @@
     <td>Open player mails inventory</td>
   </tr>
   <tr>
+    <td></td>
+    <td>marketplace.mails.other.remove</td>
+    <td>Remove items from player mail to current staff inventory</td>
+  </tr>
+  <tr>
     <td>/mp logs</td>
     <td>marketplace.logs</br></td>
     <td>Show paginated plugin logs</td>
