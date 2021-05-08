@@ -40,7 +40,7 @@
 <thead>
   <tr>
     <th>Keys</th>
-    <th>Description</th>
+    <th width=400>Description</th>
     <th>Variables</th>
   </tr>
 </thead>
@@ -68,6 +68,17 @@
   <tr>
     <td>expiration > listingsToMailsNotifCommand</td>
     <td>Commands who are executed when items is moved (expired) from listings to mails</td>
+    <td>
+     {{playerPseudo}} : Player pseudo
+     <br/>{{playerUUID}} : Player UUID
+     <br/>{{quantity}} : Item quantity
+     <br/>{{itemStack}} : Item type
+     <br/>{{price}} : Item unit price
+    </td>
+  </tr>
+  <tr>
+    <td>expiration > mailsToDeleteNotifCommand</td>
+    <td>Commands who are executed when items is deleted when is expired from mails</td>
     <td>
      {{playerPseudo}} : Player pseudo
      <br/>{{playerUUID}} : Player UUID
