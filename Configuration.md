@@ -40,8 +40,8 @@
 <thead>
   <tr>
     <th>Keys</th>
-    <th width=400>Description</th>
-    <th>Variables</th>
+    <th>Description</th>
+    <th width=400>Variables</th>
   </tr>
 </thead>
 <tbody>
