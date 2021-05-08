@@ -117,5 +117,15 @@
     <td>Material used on filter inventory slot - In 1.12.2, you need to use old format like MATERIAL_TYPE:DATA</td>
     <td></td>
   </tr>
+  <tr>
+    <td>inventoryValidItem</td>
+    <td>Material used on confirm inventory to validate - In 1.12.2, you need to use old format like MATERIAL_TYPE:DATA</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>inventoryCancelItem</td>
+    <td>Material used on confirm inventory to cancel - In 1.12.2, you need to use old format like MATERIAL_TYPE:DATA</td>
+    <td></td>
+  </tr>
 </tbody>
 </table>
