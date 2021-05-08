@@ -97,5 +97,25 @@
      <br/>{{price}} : Item price
     </td>
   </tr>
+  <tr>
+    <td>maxDecimalMoney</td>
+    <td>Max decimal allowed in unit price of marketplace add command</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>maxMoneyToSellItem</td>
+    <td>Max unit price allowed of marketplace add command</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>inventoryLoreMaterial > empty</td>
+    <td>Material used on empty inventory slot - In 1.12.2, you need to use old format like MATERIAL_TYPE:DATA - Example : STAINED_GLASS_PANE:7</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>inventoryLoreMaterial > filter</td>
+    <td>Material used on filter inventory slot - In 1.12.2, you need to use old format like MATERIAL_TYPE:DATA</td>
+    <td></td>
+  </tr>
 </tbody>
 </table>
