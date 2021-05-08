@@ -82,8 +82,19 @@
     <td>
      {{playerPseudo}} : Player pseudo
      <br/>{{playerUUID}} : Player UUID
-     <br/>{{quantity}} : Item quantity who expired
-     <br/>{{itemStack}} : Item type who expired
+     <br/>{{quantity}} : Item quantity
+     <br/>{{itemStack}} : Item type
+    </td>
+  </tr>
+  <tr>
+    <td>sellerItemNotifCommand</td>
+    <td>Commands who are executed when items are selled</td>
+    <td>
+     {{playerPseudo}} : Seller player pseudo
+     <br/>{{playerUUID}} : Seller player UUID
+     <br/>{{quantity}} : Item quantity
+     <br/>{{itemStack}} : Item type
+     <br/>{{price}} : Item price
     </td>
   </tr>
 </tbody>
