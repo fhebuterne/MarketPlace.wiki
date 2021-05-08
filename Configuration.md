@@ -41,7 +41,7 @@
   <tr>
     <th>Keys</th>
     <th>Description</th>
-    <th width=400>Variables</th>
+    <th width=300>Variables</th>
   </tr>
 </thead>
 <tbody>
