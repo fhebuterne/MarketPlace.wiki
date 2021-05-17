@@ -45,9 +45,9 @@
     <td>Remove items from player mail to current staff inventory</td>
   </tr>
   <tr>
-    <td>/mp logs</td>
+    <td>/mp logs [player|uuid]</td>
     <td>marketplace.logs</br></td>
-    <td>Show paginated plugin logs</td>
+    <td>Show paginated plugin logs with or without player or uuid</td>
   </tr>
   <tr>
     <td>/mp reload</td>
