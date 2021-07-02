@@ -54,5 +54,10 @@
     <td>marketplace.reload</br></td>
     <td>Reload plugin configuration and translation</td>
   </tr>
+  <tr>
+    <td>/mp help</td>
+    <td>marketplace.help</br></td>
+    <td>Show marketplace commands list</td>
+  </tr>
 </tbody>
 </table>
