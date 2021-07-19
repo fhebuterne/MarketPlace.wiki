@@ -8,7 +8,8 @@
     "database": "minecraft",
     "port": 3306,
     "username": "minecraft",
-    "password": ""
+    "password": "",
+    "type": "MYSQL"
   },
   "expiration": {
     "playerToListings": 604800,
@@ -52,7 +53,7 @@
   </tr>
   <tr>
     <td>database</td>
-    <td>MySQL is required here</td>
+    <td>MySQL configuration is required here - type could be **MYSQL** or **MARIADB** (in uppercase)</td>
     <td></td>
   </tr>
   <tr>
