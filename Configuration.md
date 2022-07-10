@@ -53,7 +53,7 @@
   </tr>
   <tr>
     <td>database</td>
-    <td>MySQL configuration is required here - type could be **MYSQL** or **MARIADB** (in uppercase)</td>
+    <td>MySQL configuration is required here - type could be **MYSQL**, **MARIADB** or **SQLITE** (in uppercase)</td>
     <td></td>
   </tr>
   <tr>
